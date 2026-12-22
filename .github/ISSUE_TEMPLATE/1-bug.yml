@@ -1,0 +1,48 @@
+name: Bug report
+description: "Something behaves wrong: a crash, a wrong result, an unexpected error."
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: "Never put secrets, tokens or personal data in an issue. Report a security vulnerability to the repository owner privately."
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What did you expect to happen?
+      placeholder: For example, the list page shows all saved items.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened instead? Include any error or unexpected output.
+      placeholder: For example, the list page stops with an error.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Repro
+      description: List the commands and steps needed to reproduce the problem, in order. Remove tokens, API keys and personal paths first.
+      value: "1. "
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Give the version, commit or deployed environment, and name your operating system or browser.
+      placeholder: commit abc1234; macOS 15
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add the relevant log or command output, or describe what you saw. Remove tokens, API keys, environment variables and personal paths before you paste. Never paste secrets here.
+      render: text
+    validations:
+      required: true

@@ -1,0 +1,41 @@
+name: Change request
+description: "Something to build or change: a feature, an enhancement, or a docs fix. Plain questions belong here too."
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: "Never put secrets, tokens or personal data in an issue. Report a security vulnerability to the repository owner privately."
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What do you want to build or change?
+      placeholder: Describe the outcome you are looking for.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance
+      description: How will you know this is done?
+      placeholder: List the things that should be true when this is complete.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What should this request leave unchanged?
+      placeholder: none
+      value: "none"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add links, examples, or other details that help explain the request.
+      placeholder: Include anything that helps someone understand what you need.
+    validations:
+      required: true
